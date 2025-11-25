@@ -34,7 +34,7 @@ const Hero = () => {
                 <h3 className='bold-24 text-secondary font-thin
                 '>Explore Books You'll Love</h3>
                 <h1 className='h1 max-w-[699px] !font-[800]
-                leading-none'>Fina Your Next Book</h1>
+                leading-none'>Find Your Next Book</h1>
                 <h2 className='capitalize h2 tracking-wider'>Up to 40% OFF This Week</h2>
                 <p className='max-w-xl pt-5'>
                     Discover the joy of reading with our carefully
